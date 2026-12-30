@@ -1,0 +1,5 @@
+faster-whisper==1.2.1
+av==16.1.0
+ctranslate2==4.9.5
+piper-tts==1.9.2
+setuptools==84.2.1

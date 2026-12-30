@@ -1,0 +1,45 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+.npmrc
+.pypirc
+secrets/
+
+# Local conversations, databases, recordings and model weights
+/artifacts/
+recordings/
+models/
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.onnx*
+*.wav
+!frontend/src/appointment-demo.wav
+*.mp3
+*.webm
+*.mp4
+!docs/walkthrough.mp4
+*.sql
+*.zip
+
+# Environments, generated code and IDE state
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+dist/
+*.tsbuildinfo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+

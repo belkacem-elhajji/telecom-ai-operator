@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Comment activer mon roaming international ?",
+    "answer": "Vous pouvez activer le roaming directement depuis votre espace client ou en envoyant ROAMING ON au 555. Le service est gratuit, seules les communications à l'étranger sont facturées selon votre forfait."
+  },
+  {
+    "question": "Quels sont les forfaits mobiles disponibles ?",
+    "answer": "Nous proposons quatre forfaits principaux : Starter 5Go (50 DH/mois), Standard 20Go (200 DH/mois), Premium 30Go (300 DH/mois) et Illimité Pro (499.99 DH/mois)."
+  },
+  {
+    "question": "Comment vérifier mon solde et ma consommation ?",
+    "answer": "Composez *555# depuis votre téléphone pour consulter votre solde et la consommation restante de votre forfait. Vous pouvez aussi vous connecter à votre espace client."
+  },
+  {
+    "question": "Que faire si je n'ai plus de réseau ?",
+    "answer": "Vérifiez d'abord la couverture dans votre zone et redémarrez votre téléphone. Si le problème persiste, nous pouvons ouvrir un ticket technique pour vous."
+  },
+  {
+    "question": "Comment changer mon forfait ?",
+    "answer": "Le changement de forfait se fait depuis votre espace client ou en agence. Le nouveau forfait prend effet au début du mois suivant."
+  },
+  {
+    "question": "Que faire si ma carte SIM ne fonctionne plus ?",
+    "answer": "Si votre carte SIM est défectueuse, nous pouvons vous en envoyer une nouvelle. Veuillez fournir votre numéro et votre adresse postale pour la livraison."
+  },
+  {
+    "question": "Comment payer ma facture ?",
+    "answer": "Vous pouvez payer votre facture en ligne via votre espace client, par prélèvement automatique, en agence ou dans n'importe quel point de paiement agréé."
+  },
+  {
+    "question": "Quels sont les horaires du service client ?",
+    "answer": "Notre service client est disponible 7j/7 de 8h à 22h. Pour les urgences techniques, une assistance 24h/24 est accessible au 555."
+  },
+  {
+    "question": "Comment résilier mon abonnement ?",
+    "answer": "La résiliation se fait par courrier recommandé ou en agence avec un préavis de 30 jours. Des frais peuvent s'appliquer si vous êtes encore sous engagement."
+  },
+  {
+    "question": "Mon Internet est lent, que faire ?",
+    "answer": "Vérifiez que vous n'avez pas atteint votre quota de données. Sinon, redémarrez votre routeur ou téléphone. Si la lenteur persiste, nous ouvrirons un ticket technique."
+  },
+  {
+    "question": "Comment souscrire à un forfait Premium 30Go ?",
+    "answer": "Vous pouvez souscrire au forfait Premium 30Go à 300 DH/mois en ligne, en agence, ou en appelant le 555. Il inclut 30Go de données et appels illimités."
+  },
+  {
+    "question": "Où trouver l'agence la plus proche ?",
+    "answer": "Vous trouverez la liste des agences sur notre site web ou sur l'application mobile, avec un système de géolocalisation. Nous avons des agences à Casablanca, Rabat, Fès, Marrakech, Tanger et dans toutes les grandes villes du Maroc."
+  }
+]
